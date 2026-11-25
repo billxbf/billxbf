@@ -4,11 +4,11 @@
 
 ⭐ [NVIDIA-NeMo/ProRL-Agent-Server](https://github.com/NVIDIA-NeMo/ProRL-Agent-Server) (Polar) | Agentic RL on any harness at scale. 
 
-🤖 [Gentopia](https://github.com/Gentopia-AI/Gentopia) | One of the earliest multi-agent framework and benchmarking tool.
+🤖 [Gentopia-AI/Gentopia](https://github.com/Gentopia-AI/Gentopia) | One of the earliest multi-agent framework and benchmarking tool.
 
-🧠 [nanoGPX](https://github.com/billxbf/nanoGPX) | Clean collection of modern architectures (RoPE, GQA, RMSNorm, MoE, SSM, etc.) forked from nanoGPT. 
+🧠 [billxbf/nanoGPX](https://github.com/billxbf/nanoGPX) | Clean collection of modern architectures (RoPE, GQA, RMSNorm, MoE, SSM, etc.) forked from nanoGPT. 
 
-🚀 [ReWOO](https://github.com/billxbf/ReWOO) | Decoupling reasoning from observation for efficient agent context management.
+🚀 [billxbf/ReWOO](https://github.com/billxbf/ReWOO) | Decoupling reasoning from observation for efficient agent context management.
 
 **> Contributing**
 
