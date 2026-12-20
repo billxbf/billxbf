@@ -1,5 +1,7 @@
 **> Built / Maintaining**
 
+☕ [NVlabs/MineBrew](https://github.com/NVlabs/MineBrew) | Full-stack RL post-training for custom agents.
+
 🎨 [NVlabs/Skill2Env](https://github.com/NVlabs/Skill2Env) | Reinforcing agents with collective Skills.  
 
 ⭐ [NVIDIA-NeMo/ProRL-Agent-Server](https://github.com/NVIDIA-NeMo/ProRL-Agent-Server) (Polar) | Agentic RL on any harness at scale. 
