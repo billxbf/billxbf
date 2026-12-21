@@ -1,4 +1,4 @@
-**> Built / Maintaining**
+**> Created & Maintaining**
 
 ☕ [NVlabs/MineBrew](https://github.com/NVlabs/MineBrew) | Full-stack RL post-training for custom agents.
 
@@ -12,7 +12,7 @@
 
 🚀 [billxbf/ReWOO](https://github.com/billxbf/ReWOO) | Decoupling reasoning from observation for efficient agent context management.
 
-**> Contributing**
+**> Contributing to**
 
 🦋 [NVIDIA-NeMo/labs-molt](https://github.com/NVIDIA-NeMo/labs-molt) | Clean RL infra for research, pytorch FSDP (Nemo AutoModel) + vLLM. 
 
@@ -20,8 +20,8 @@
 
 🍙 [THUDM/slime](https://github.com/THUDM/slime) | Clean RL infra designed for scaling, based on Megatron-LM and SGLang. 
 
-🧰 [NVIDIA/NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | Nvidia agent harness engineering SDK.
-
 🌍 [NVIDIA-NeMo/gym](https://github.com/NVIDIA-NeMo/gym) | Nvidia NeMo RL environment & rollout collections. 
+
+🧰 [NVIDIA/NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | Nvidia agent harness engineering SDK.
 
 
